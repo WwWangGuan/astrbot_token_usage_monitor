@@ -1,0 +1,23 @@
+{
+  "accounts": [
+    {
+      "name": "ExamplePacky",
+      "type": "packy",
+      "api_base": "https://example.com",
+      "api_key": "sk-YOUR_PACKY_API_KEY",
+      "unit_divisor": 100,
+      "enable_daily_push": true,
+      "push_group_id": "123456789",
+      "push_time": "23:45"
+    },
+    {
+      "name": "ExampleOpenGo",
+      "type": "opengo",
+      "api_base": "https://opencode.ai/zen/go/v1",
+      "api_key": "sk-YOUR_OPENGO_API_KEY",
+      "enable_daily_push": true,
+      "push_group_id": "123456789",
+      "push_time": "23:45"
+    }
+  ]
+}

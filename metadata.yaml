@@ -1,0 +1,6 @@
+name: astrbot_token_usage_monitor
+desc: 自动监测 API 账号每日用量与剩余额度，支持群内命令查询与每日定时推送
+help: 群内发送 /用量 查询当日用量与剩余额度；支持每日定时推送到指定群
+version: v1.1.0
+author: opencode
+repo: https://github.com/WwWangGuan/astrbot_token_usage_monitor

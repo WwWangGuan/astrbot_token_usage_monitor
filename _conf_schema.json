@@ -1,0 +1,61 @@
+{
+  "accounts": {
+    "description": "要监测的 API 账号列表",
+    "type": "template_list",
+    "default": [],
+    "hint": "每个账号需配置：名称别名、类型（packy=cf.api.fan 格式 / opengo=opencode.ai 格式）、Base URL、API Key，以及每日推送设置。",
+    "templates": {
+      "account": {
+        "name": "API 账号",
+        "display_item": "name",
+        "items": {
+          "name": {
+            "description": "账号别名",
+            "type": "string",
+            "default": "",
+            "hint": "如 WwWangGuan"
+          },
+          "type": {
+            "description": "接口类型",
+            "type": "string",
+            "options": ["packy", "opengo"],
+            "default": "packy",
+            "hint": "packy=cf.api.fan 等 Packy 格式（/dashboard/billing/usage）；opengo=opencode.ai 格式（/usage 百分比）"
+          },
+          "api_base": {
+            "description": "Base URL",
+            "type": "string",
+            "default": "",
+            "hint": "例如 https://cf.api.fan 或 https://opencode.ai/zen/go/v1"
+          },
+          "api_key": {
+            "description": "API Key",
+            "type": "string",
+            "default": ""
+          },
+          "unit_divisor": {
+            "description": "用量单位除数（仅 packy）",
+            "type": "int",
+            "default": 100,
+            "hint": "packy 接口返回的是分，需除以 100 得到美元/元"
+          },
+          "enable_daily_push": {
+            "description": "启用每日推送",
+            "type": "bool",
+            "default": true
+          },
+          "push_group_id": {
+            "description": "每日推送目标群号",
+            "type": "string",
+            "default": ""
+          },
+          "push_time": {
+            "description": "每日推送时间 (HH:MM)",
+            "type": "string",
+            "default": "23:00"
+          }
+        }
+      }
+    }
+  }
+}
